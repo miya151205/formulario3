@@ -1,1 +1,46 @@
-hola
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div itemscope itemtype="https://schema.org/Event">
+  <h1 itemprop="name">Festival de Ciencia y Tecnología 2025</h1>
+  <p itemprop="description">
+    Un evento donde estudiantes y profesionales presentan sus proyectos de innovación y tecnología.
+  </p>
+
+  <p>
+    Fecha: 
+    <time itemprop="startDate" datetime="2025-11-15T09:00">15 de noviembre de 2025, 9:00 a.m.</time>
+  </p>
+
+  <p>
+    Lugar: 
+    <span itemprop="location" itemscope itemtype="https://schema.org/Place">
+      <span itemprop="name">Centro de Convenciones de Bogotá</span>,
+      <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+        <span itemprop="streetAddress">Calle 26 #38A-40</span>,
+        <span itemprop="addressLocality">Bogotá</span>,
+        <span itemprop="addressCountry">Colombia</span>
+      </span>
+    </span>
+  </p>
+
+  <p>
+     Precio de entrada: 
+    <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+      <span itemprop="price">0</span> COP (entrada libre)
+      <link itemprop="availability" href="https://schema.org/InStock" />
+    </span>
+  </p>
+
+  <p>
+    Más información: 
+    <a href="https://festivalciencia2025.com" itemprop="url">festivalciencia2025.com</a>
+  </p>
+</div>
+</body>
+</html>
